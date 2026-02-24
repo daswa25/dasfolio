@@ -1,38 +1,130 @@
-.App {
-  text-align: center;
-}
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+body {
+  background-color: #000911;
+  overflow-x: hidden;
   color: white;
+  font-family: 'Roboto Mono', monospace;
+  cursor: url(http://www.rw-designer.com/cursor-extern.php?id=130865), auto;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
   }
-  to {
-    transform: rotate(360deg);
+
+  100% {
+    transform: translateX(-100%);
+  }
+
+}
+
+.marquee {
+  animation: marquee 20s linear infinite;
+  display: block;
+  min-width: 100%;
+  position: absolute;
+  top: 4px;
+  left: 0;
+  white-space: nowrap;
+  overflow-x: hidden;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+}
+
+.custom-card:hover {
+  box-shadow: inset 0 0 10px 1px rgba(255, 255, 255, 0.7);
+
+}
+
+
+
+.nav-custom {
+  background-color: #021e3a !important;
+  opacity: 0.1 !important;
+}
+
+.blinks {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+.custom-nav {
+  background-color: #000812 !important;
+
+
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: white !important;
+}
+
+.navbar-nav .nav-item:hover {
+  border-bottom: 1px solid white
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  /* puts it behind your content */
+}
+
+.custom-card {
+  background: #000812 !important;
+  color: white !important;
+  opacity: 69%;
+}
+
+.custom-card:hover {
+  opacity: 88%;
+}
+
+.move-in {
+  animation: move-in 3s ease-in-out;
+}
+
+@keyframes move-in {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.move-left {
+  animation: move-left 3s ease-in-out;
+}
+
+@keyframes move-left {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(0);
   }
 }
